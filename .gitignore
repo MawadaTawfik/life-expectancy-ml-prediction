@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files (do not commit large raw data to GitHub)
+data/raw/
+data/external/
+*.csv
+*.xlsx
+*.json
+*.parquet
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Secrets & API keys
+secrets.yaml
+*.pem
+*.key
